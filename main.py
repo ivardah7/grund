@@ -1,3 +1,3 @@
 import data 
 
-data.get_tempatures()
+resultat = data.collect_scores()
