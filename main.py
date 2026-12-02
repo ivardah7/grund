@@ -1,3 +1,6 @@
 import data 
 
-resultat = data.collect_scores()
+import show 
+
+temperatures = data.get_temperatures()
+show.show_tempetures(temperatures)
